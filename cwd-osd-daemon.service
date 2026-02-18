@@ -1,0 +1,13 @@
+[Unit]
+Description=CWD OSD for Ghostty terminals
+PartOf=niri.service
+After=niri.service
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/cwd-osd-daemon
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=niri.service
